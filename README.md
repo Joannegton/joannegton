@@ -1,19 +1,26 @@
-## Olá Terraqueos 👋
-Eu sou Wellington Tavares, um entusiasta em desenvolvimento de software, atualmente focado em desenvolvimento Full-stack. Apaixonado por tecnologia, sempre busco inovar e contribuir para projetos que façam a diferença.
+# Wellington Tavares Galbarini
 
-## 🌟 Projetos em destaque
-- [NeedDroneReact](https://github.com/Joannegton/needDrone_front): Um site para interligar o piloto com o cliente.
-- [NeedDroneApp](https://github.com/Joannegton/NeedDroneApp): Um app Android para interligar o piloto com o cliente.
+**Desenvolvedor Full-stack TypeScript & Mobile Flutter**
 
+Construo produtos completos — do banco de dados à interface — com TypeScript no backend e na web, e Flutter no mobile. Trabalho com testes automatizados, revisão por pull requests e Docker no dia a dia.
 
-### 🔥 Linguagens mais utilizadas
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=joannegton&layout=compact&hide=css,html&theme=dracula)
+## Stack principal
 
-## 🛠️ Tecnologias e Ferramentas
-- **Linguagens**: Kotlin, Java, Python, Php, typescript.
-- **Frameworks**: Jetpack Compose, Spring Boot, React, Angular, Nest
-- **Ferramentas**: Android Studio, Git, Docker, VS Code, redis, kafka
+- **Backend:** TypeScript, Node.js, NestJS, APIs REST, Supabase, PostgreSQL
+- **Web:** TypeScript, React, PWA
+- **Mobile:** Flutter, Dart
+- **Ferramentas:** Docker, Git/GitHub, testes automatizados, CI
 
-## 📫 Como me encontrar
+## Projetos em destaque
+
+- **[Morada](https://github.com/Joannegton/Morada)** — PWA para portarias e condomínios: registro de encomendas com leitura de etiqueta, aviso a moradores, retirada com assinatura na tela, histórico com trilha de auditoria e backup criptografado. TypeScript, testes automatizados e fluxo de PRs com integração contínua.
+- **[botFinancaSheet](https://github.com/Joannegton/botFinancaSheet)** — Bot de Telegram para registro automático de gastos com salvamento e análise em Google Sheets. TypeScript e Docker.
+- **[ChefIA](https://github.com/Joannegton/chef_ia_api)** — API REST de geração de receitas com IA (NestJS, Google Gemini e Supabase), com app mobile em Flutter: [chef_ia](https://github.com/Joannegton/chef_ia).
+- **[SpeakRooms](https://github.com/Joannegton/SpeakRooms-FullStack)** — Plataforma full-stack de conversação em inglês em tempo real, com salas temáticas por nível de fluência. TypeScript.
+- **[Marketplace Multi-ONG](https://github.com/Joannegton/marketplace-multi-ong)** — Marketplace para múltiplas ONGs, com backend e frontend em TypeScript rodando em Docker Compose.
+
+## Contato
+
 - LinkedIn: [Wellington Tavares](https://www.linkedin.com/in/wellington-tavares-galbarini-21b915a9/)
-- Email: wtg131998@gmail.com
+- E-mail: wtg131998@gmail.com
+- Portfólio: https://joannegton.github.io/meu_portifolio
